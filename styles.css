@@ -498,12 +498,52 @@ footer {
     to { background-position: 200% center; }
 }
 
-/* Responsive */
+/* Responsive Mobile Optimizations */
 @media (max-width: 768px) {
-    .main-title { font-size: 3.5rem; }
-    .name-title { font-size: 5rem; }
-    .glass-card { padding: 2rem 1.5rem; }
-    .intro-name { font-size: 4rem; }
+    .container {
+        padding: 1rem;
+        gap: 2rem;
+    }
+
+    .main-title { font-size: 3rem; }
+    
+    .name-title { 
+        font-size: 3.5rem; 
+        margin-bottom: 1rem;
+    }
+
+    .text-bubble {
+        padding: 2rem 1.5rem;
+        border-radius: 30px;
+    }
+    
+    .text-bubble::after {
+        width: 30%;
+        height: 20%;
+    }
+
+    .glass-card { 
+        padding: 1.5rem 1rem; 
+    }
+    
+    .glass-card h3 {
+        font-size: 2rem;
+    }
+
+    .ips-photos {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .ips-img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .intro-name { 
+        font-size: 3.5rem; 
+    }
     
     .friendship-banner {
         flex-direction: column;
@@ -511,6 +551,63 @@ footer {
         padding: 1.5rem;
         border-radius: 30px;
     }
+
+    .friendship-text {
+        font-size: 1.8rem;
+    }
+
+    /* Scale down photo bubbles */
+    .bubble-1 { width: 140px; height: 140px; }
+    .bubble-2 { width: 110px; height: 110px; }
+    .bubble-3 { width: 160px; height: 160px; }
+    .bubble-4 { width: 120px; height: 120px; }
+    .bubble-5 { width: 130px; height: 130px; }
+
+    /* Quiz fixes */
+    .quiz-section {
+        padding: 1.5rem 1rem;
+    }
+    .options-grid {
+        grid-template-columns: 1fr;
+    }
+    .question-text {
+        font-size: 1.1rem;
+    }
+    #score-text {
+        font-size: 2.5rem;
+    }
+    .name-input {
+        width: 95%;
+    }
+
+    /* Audio / Theme Toggles scaling */
+    .audio-toggle {
+        top: 10px;
+        right: 10px;
+        width: 40px;
+        height: 40px;
+        font-size: 1.2rem;
+    }
+    .theme-toggle {
+        top: 10px;
+        right: 60px;
+        width: 40px;
+        height: 40px;
+        font-size: 1.2rem;
+    }
+    
+    .tech-stack {
+        padding: 1rem;
+    }
+}
+
+/* Extra small devices */
+@media (max-width: 400px) {
+    .main-title { font-size: 2.5rem; }
+    .name-title { font-size: 2.8rem; }
+    .intro-name { font-size: 2.8rem; }
+    .gallery-title { font-size: 2rem; }
+    .friendship-text { font-size: 1.5rem; }
 }
 
 /* Intro Overlay */
