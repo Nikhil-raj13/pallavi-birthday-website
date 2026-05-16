@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Pallavi</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Intro Overlay -->
+    <div id="intro-overlay" class="intro-overlay">
+        <div class="intro-content">
+            <p class="intro-text">A special surprise for...</p>
+            <h2 class="intro-name">Pallavi</h2>
+            <button id="open-btn" class="open-btn">Open Surprise 🎁</button>
+        </div>
+    </div>
+
+    <!-- Confetti Canvas -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <!-- Audio Control -->
+    <button id="audio-toggle" class="audio-toggle">
+        🔇
+    </button>
+
+    <!-- Theme Control -->
+    <button id="theme-toggle" class="theme-toggle">
+        ☀️
+    </button>
+
+    <!-- Main Container -->
+    <main class="container">
+        
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="glow-orb orb-1"></div>
+            <div class="glow-orb orb-2"></div>
+            <div class="hero-content text-bubble">
+                <p class="pre-title">Wishing a very special</p>
+                <h1 class="main-title">Happy Birthday</h1>
+                <h2 class="name-title">Pallavi</h2>
+                <div class="decor-line"></div>
+                <p class="subtitle">May all your dreams come true today and always!</p>
+            </div>
+        </section>
+
+        <!-- Message Section -->
+        <section class="message-section">
+            <div class="glass-card">
+                <h3>To the Future IPS Officer</h3>
+                <div class="ips-photos">
+                    <img src="https://img.freepik.com/premium-vector/police-officer-cute-cartoon-character_138676-2023.jpg" alt="IPS Cartoon" class="ips-img">
+                    <img src="https://img.freepik.com/premium-vector/police-woman-character-vector-illustration_73842-156.jpg" alt="Future IPS" class="ips-img">
+                </div>
+                <p>
+                    Happy Birthday, Pallavi! As you celebrate today, always remember your ultimate dream. The journey to becoming an IPS officer requires courage, discipline, and unwavering determination—qualities you already possess. May this year bring you closer to those three golden letters on your shoulders. Keep striving, keep shining, and never give up on your dreams!
+                </p>
+                <blockquote class="ips-quote">
+                    "An officer is not defined merely by the stars on their shoulders, but by the fire in their soul, their courage in the face of adversity, and an unwavering commitment to justice." <br>— The making of a true IPS Officer
+                </blockquote>
+                <div class="signature">With love, <br>Sugandha & Ruchi</div>
+            </div>
+        </section>
+
+        <!-- Friendship Banner -->
+        <div class="friendship-banner">
+            <h3 class="friendship-text">Sugandha & Ruchi</h3>
+            <div class="heart-icon">❤️</div>
+            <h3 class="friendship-text">Friends Forever</h3>
+        </div>
+
+        <!-- Gallery / Decorative Section -->
+        <section class="gallery-section">
+            <h3 class="gallery-title">Beautiful Memories</h3>
+            <div class="bubble-container">
+                <div class="bubble bubble-1" style="background-image: url('images/photo1.png');"></div>
+                <div class="bubble bubble-2" style="background-image: url('images/photo2.jpg');"></div>
+                <div class="bubble bubble-3" style="background-image: url('images/photo3.png');"></div>
+                <div class="bubble bubble-4" style="background-image: url('images/photo4.png');"></div>
+                <div class="bubble bubble-5" style="background-image: url('images/photo5.png');"></div>
+            </div>
+        </section>
+
+        <!-- Quiz Section -->
+        <section class="quiz-section glass-panel">
+            <h3 class="gallery-title" style="font-size: 2.5rem; margin-bottom: 1rem;">How well do you know Pallavi? 🤔</h3>
+            
+            <div id="intro-quiz">
+                <p style="font-size: 1.2rem; margin-bottom: 1rem;">Enter your name to start the quiz!</p>
+                <input type="text" id="player-name" placeholder="Your Name" class="name-input">
+                <br>
+                <button id="start-quiz-btn" class="open-btn" style="padding: 0.8rem 2rem;">Start Quiz</button>
+            </div>
+
+            <div id="quiz-container" class="hidden">
+                <!-- Quiz questions will be injected here -->
+            </div>
+            <div id="quiz-result" class="hidden">
+                <h4 id="score-text"></h4>
+                <div class="progress-bar-container">
+                    <div id="progress-bar" class="progress-bar"></div>
+                </div>
+                <p id="feedback-text" style="font-size: 1.2rem; margin-bottom: 2rem;"></p>
+                <button id="restart-quiz" class="open-btn">Play Again</button>
+
+                <div id="leaderboard" style="margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--glass-border);">
+                    <h4 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--secondary-color);">Leaderboard</h4>
+                    <ul id="leaderboard-list" class="leaderboard-list"></ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Tech Stack Section -->
+    <section class="tech-stack">
+        <p>Built with ❤️ using</p>
+        <div class="tech-icons">
+            <span class="tech-tag">HTML5</span>
+            <span class="tech-tag">CSS3</span>
+            <span class="tech-tag">Vanilla JS</span>
+            <span class="tech-tag">Web Audio API</span>
+            <span class="tech-tag">Glassmorphism</span>
+        </div>
+    </section>
+
+    <footer>
+        <p>Developed by Ruchi 💻 | Web Design</p>
+    </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
